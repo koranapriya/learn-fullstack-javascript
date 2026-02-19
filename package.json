@@ -1,0 +1,12 @@
+{
+  "name": "health-agent",
+  "version": "1.0.0",
+  "description": "A health agent that provides lifestyle-based health suggestions",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test src/__tests__/"
+  },
+  "keywords": ["health", "agent", "lifestyle"],
+  "license": "GPL-3.0"
+}
